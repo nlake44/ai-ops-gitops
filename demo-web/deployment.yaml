@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: nginx
-          image: nginx:day8-image-does-not-exist-123456
+          image: nginx:stable-alpine
           ports:
             - containerPort: 80
           resources:
