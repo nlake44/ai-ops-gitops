@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: nginx
-          image: nginx:stable-alpine
+          image: nginx:day9-invalid-123456
           ports:
             - containerPort: 80
           resources:
